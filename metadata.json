@@ -1,0 +1,11 @@
+{
+  "name": "TranscribeAI",
+  "description": "Professional AI-Powered Multilingual Video & Audio Transcription, YouTube Link Processing, Instant Translation, Key Insights & Interactive Q&A Platform",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
